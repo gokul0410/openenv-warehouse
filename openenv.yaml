@@ -1,0 +1,15 @@
+name: warehouse-env
+description: Smart warehouse robot navigation
+
+actions:
+  - up
+  - down
+  - left
+  - right
+
+observation:
+  agent: position
+  goal: position
+  obstacles: list
+
+reward_range: [0.0, 1.0]
